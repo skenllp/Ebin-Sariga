@@ -1244,14 +1244,6 @@ main section > .page-divider {
 .venue-photo img{width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block}
 @media(min-width:768px){.venue-photo{aspect-ratio:16/11}.venue-photo img{object-position:center 45%}}
 
-/* Venue as full-bleed section */
-.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.events-section{position:relative;isolation:isolate;min-height:max(100svh,780px);display:flex;align-items:flex-end;justify-content:center;padding:clamp(300px,62vw,520px) 20px clamp(32px,6vw,72px);background:#cfe0ea url(../images/church.jpg) center 30%/cover no-repeat}
-.events-section::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(255,253,249,0) 35%,rgba(38,58,43,.45) 100%)}
-.events-section .events-grid{width:100%;max-width:600px}
-.events-section .event-card{background:rgba(255,253,249,.93);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.event-kicker--lead{font-size:clamp(1.5rem,3.4vw,2rem);color:var(--sage)}
-@media(min-width:900px){.events-section{background-position:center 38%}}
 
 /* Venue section v2: photo above (mobile) / beside (desktop), church always visible */
 .events-section{display:block;min-height:0;padding:0 20px clamp(48px,8vw,72px);background:var(--ivory-deep)}
