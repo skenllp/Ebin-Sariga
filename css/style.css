@@ -1256,3 +1256,7 @@ main section > .page-divider {
   .events-section .events-grid{margin:0;padding:clamp(32px,5vw,72px);justify-self:center}
   .events-section .event-card{box-shadow:none}
 }
+
+/* Music button on the left */
+.floating-music{position:fixed;bottom:24px;left:24px;z-index:50}
+@media(max-width:600px){.floating-buttons,.floating-music{bottom:18px}.floating-buttons{right:16px}.floating-music{left:16px}}
