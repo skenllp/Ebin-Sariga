@@ -1260,3 +1260,14 @@ main section > .page-divider {
 /* Music button on the left */
 .floating-music{position:fixed;bottom:24px;left:24px;z-index:50}
 @media(max-width:600px){.floating-buttons,.floating-music{bottom:18px}.floating-buttons{right:16px}.floating-music{left:16px}}
+
+/* Footer divider anchors to the footer, not the page */
+.ashirwad{position:relative}
+
+/* Scroll-down arrow in hero */
+.scroll-down{position:absolute;left:50%;bottom:clamp(40px,7vh,64px);margin-left:-24px;width:48px;height:48px;z-index:2;color:var(--gold)}
+.scroll-down-ring{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border:1px solid var(--gold-light);border-radius:50%;background:rgba(255,253,249,.7);animation:sdBob 2.2s ease-in-out infinite;transition:background .25s,color .25s}
+.scroll-down-ring svg{width:22px;height:22px}
+.scroll-down:hover .scroll-down-ring{background:var(--sage);color:var(--ivory);border-color:var(--sage)}
+.scroll-down:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:50%}
+@keyframes sdBob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
